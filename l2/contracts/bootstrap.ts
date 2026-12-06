@@ -1,6 +1,6 @@
 /// <mls fileReference="_102029_/l2/contracts/bootstrap.ts" enhancement="_blank" />
 
-import type { ProjectNavigationEntry } from '/_102029_/l2/runtimeConfigTypes.js';
+import type { ProjectNavigationEntry, ProjectPageHelpStep } from '/_102029_/l2/runtimeConfigTypes.js';
 
 export type MasterFrontendShellMode = 'spa' | 'pwa';
 
@@ -96,6 +96,7 @@ export interface MasterFrontendRouteDefinition {
   loadingKey?: string;
   preload?: boolean;
   matchMode?: MasterFrontendRouteMatchMode;
+  help?: ProjectPageHelpStep[];
 }
 
 export interface MasterFrontendModuleFrontendDefinition {

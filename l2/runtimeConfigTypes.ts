@@ -18,6 +18,13 @@ export interface ProjectModuleFrontendEntrypoint {
   componentTag: string;
 }
 
+/** One explain step copied from l2/<module>/web/help.json onto the page. The runtime only reads it. */
+export interface ProjectPageHelpStep {
+  stepId: string;
+  title: Record<string, string>;
+  text: Record<string, string>;
+}
+
 export interface ProjectFrontendPageConfig {
   pageId: string;
   route: string;
@@ -25,6 +32,7 @@ export interface ProjectFrontendPageConfig {
   definition?: string;
   componentTag: string;
   title?: string;
+  help?: ProjectPageHelpStep[];
 }
 
 export interface ProjectModuleFrontendConfig {
