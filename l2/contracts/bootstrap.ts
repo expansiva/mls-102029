@@ -96,6 +96,8 @@ export interface MasterFrontendRouteDefinition {
   loadingKey?: string;
   preload?: boolean;
   matchMode?: MasterFrontendRouteMatchMode;
+  /** Title per module language, keyed by language code. The L2 writes it, the runtime only reads it. */
+  titles?: Record<string, string>;
   help?: ProjectPageHelpStep[];
 }
 

@@ -32,6 +32,8 @@ export interface ProjectFrontendPageConfig {
   definition?: string;
   componentTag: string;
   title?: string;
+  /** Title per module language, keyed by language code. The L2 writes it, the runtime only reads it. */
+  titles?: Record<string, string>;
   help?: ProjectPageHelpStep[];
 }
 
@@ -96,6 +98,10 @@ export interface ProjectNavigationEntry {
   label: string;
   href: string;
   description?: string;
+  /** Label per module language, keyed by language code. The L2 writes it, the runtime only reads it. */
+  labels?: Record<string, string>;
+  /** Description per module language, keyed by language code. The L2 writes it, the runtime only reads it. */
+  descriptions?: Record<string, string>;
 }
 
 export interface ProjectModuleConfig {
